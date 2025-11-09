@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>INCES La Victoria – Manual Técnico Interactivo (Final)</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="mf-header"><h1>INCES La Victoria – Manual Técnico Interactivo</h1></header>
+<div class="mf-app">
+  <nav class="mf-nav">
+    <ul>
+      <li class="mf-item active" data-show="inicio">Inicio</li>
+      <li class="mf-item" data-show="informe">Contenido (Informe)</li>
+      <li class="mf-item" data-show="equipos">Equipos y Componentes</li>
+      <li class="mf-item" data-show="mantenimiento">Mantenimiento</li>
+      <li class="mf-item" data-show="desarrolladores">Desarrolladores</li>
+    </ul>
+  </nav>
+  <main class="mf-main">
+
+    <section id="inicio" class="mf-section active">
+      <h2>Bienvenido</h2>
+      <p>Bienvenido al Manual Técnico Interactivo del Centro de Formación Socialista La Victoria. Usa el menú para navegar por las secciones.</p>
+      <div class="mf-summary">
+        <div class="card"><h3>Reseña</h3><p>Historia y propósito del centro.</p></div>
+        <div class="card"><h3>Mantenimiento</h3><p>Procedimientos preventivos y correctivos.</p></div>
+        <div class="card"><h3>Equipos</h3><p>Lista de equipos y sus componentes.</p></div>
+      </div>
+    </section>
+
+    <section id="informe" class="mf-section">
+      <h2>INCES La Victoria – Manual Técnico Interactivo</h2>
+      <p class="lead">A continuación se presenta el contenido principal del manual (sin índice).</p>
+
+      <div class="section-block">
+        <h3>Introducción</h3>
+        <p>La informática es una herramienta fundamental para el desarrollo educativo y productivo. Este manual técnico describe el trabajo de mantenimiento preventivo, correctivo y predictivo realizado en el laboratorio de informática del CFS La Victoria, sirviendo como guía práctica para estudiantes del Programa Nacional de Formación en Informática.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>Reseña Histórica</h3>
+        <p>El Centro de Formación Socialista (CFS) La Victoria posee una trayectoria destacada en formación técnica.</p>
+        <div class="img-placeholder">[Espacio para imagen institucional]</div>
+      </div>
+
+      <div class="section-block">
+        <h3>Misión</h3>
+        <p><strong>Misión:</strong> Formar integralmente a los trabajadores, aprendices y a la comunidad mediante procesos educativos orientados al desarrollo técnico, productivo y humano.</p>
+        <h3>Visión</h3>
+        <p><strong>Visión:</strong> Consolidarse como una institución de referencia nacional en la formación técnica y socialista.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>Objetivos de la institución</h3>
+        <ul>
+          <li>Formación técnica y productiva</li>
+          <li>Certificación de saberes</li>
+          <li>Proyectos socioproductivos</li>
+          <li>Incorporación de TIC</li>
+        </ul>
+      </div>
+
+      <div class="section-block">
+        <h3>Capítulo — Mantenimiento</h3>
+        <p>El mantenimiento informático garantiza el correcto funcionamiento del hardware y software. Se realiza de forma planificada por estudiantes bajo la supervisión de un tutor.</p>
+        <h4>Mantenimiento Preventivo</h4>
+        <p>Acciones programadas: limpieza física, optimización de software, actualizaciones y análisis antivirus.</p>
+        <h4>Mantenimiento Correctivo</h4>
+        <p>Diagnóstico, reparación o sustitución de componentes, reinstalación de sistemas y recuperación de datos.</p>
+        <h4>Mantenimiento Predictivo</h4>
+        <p>Monitoreo y herramientas para anticipar fallas (SMART, logs, temperatura).</p>
+        <div class="tips">Recomendaciones: Apagar antes de intervenir; usar aire comprimido; realizar backups; registrar en bitácora.</div>
+      </div>
+
+      <div class="section-block">
+        <h3>Componentes - Introducción</h3>
+        <p>Descripción general de componentes y mantenimiento. Las imágenes se agregarán luego en su ubicación correspondiente.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>Conclusión</h3>
+        <p>El manual consolida prácticas de mantenimiento que fortalecen competencias técnicas y promueven la preservación de los recursos tecnológicos del CFS La Victoria.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>Glosario y Bibliografía</h3>
+        <p>Glosario breve y referencias bibliográficas según el informe.</p>
+      </div>
+    </section>
+
+    <section id="equipos" class="mf-section">
+      <h2>Equipos y Componentes</h2>
+      <p>Selecciona un equipo para ver sus componentes.</p>
+      <div class="equipos-grid" id="equipos-grid">
+        <!-- placeholders; images will be added later -->
+        <div class="equip-card" data-eq="pc1"><div class="img-placeholder">[PC Torre]</div><h4>PC Torre</h4></div>
+        <div class="equip-card" data-eq="monitor1"><div class="img-placeholder">[Monitor]</div><h4>Monitor</h4></div>
+        <div class="equip-card" data-eq="teclado1"><div class="img-placeholder">[Teclado]</div><h4>Teclado</h4></div>
+        <div class="equip-card" data-eq="mouse1"><div class="img-placeholder">[Mouse]</div><h4>Mouse</h4></div>
+        <div class="equip-card" data-eq="impresora1"><div class="img-placeholder">[Impresora]</div><h4>Impresora</h4></div>
+      </div>
+
+      <div id="componentes-area" class="componentes-area" style="display:none">
+        <button id="comp-back" class="back-btn">← Volver a Equipos</button>
+        <h3 id="comp-title">Componentes del equipo</h3>
+        <div id="comp-list" class="comp-list"></div>
+      </div>
+    </section>
+
+    <section id="mantenimiento" class="mf-section">
+      <h2>Mantenimiento (detallado)</h2>
+      <p>Procedimientos y guías para mantenimiento preventivo y correctivo.</p>
+    </section>
+
+    <section id="desarrolladores" class="mf-section">
+      <h2>Desarrolladores</h2>
+      <ul>
+        <li>Daniel Alejandro Crespo García — danielalejadrocrespo@gmail.com</li>
+        <li>David Leonardo Crespo García — davidlionadrocrespo@gmail.com</li>
+        <li>Ricardo Josué Peña Mendoza — josue63903@gmail.com</li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
